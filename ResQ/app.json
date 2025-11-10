@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "ResQ",
+    "slug": "ResQ",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permitir ao ResQ aceder à sua localização para enviar alertas de desastres."
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.resq.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBhV2kvnEyFNLJ_fNYMnufp9CCSr6IsYrY"
+        }
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O ResQ precisa da sua localização para mostrar alertas relevantes para sua área.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "O ResQ usa sua localização para enviar alertas em tempo real sobre desastres naturais em sua área.",
+        "UIBackgroundModes": [
+          "location",
+          "fetch"
+        ]
+      }
+    }
+
+  }
+}

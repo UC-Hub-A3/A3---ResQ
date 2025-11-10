@@ -1,0 +1,12 @@
+// Arquivo native_modules.gradle de exemplo
+// Gerado por um auxiliar automático para permitir que a configuração do Gradle prossiga
+// NOTA: Este é um stub mínimo. Para a vinculação automática nativa adequada, restaure o
+// arquivo native_modules.gradle original fornecido por '@react-native-community/cli-platform-android'.
+
+def applyNativeModulesSettingsGradle(settings) {
+    println('Placeholder native_modules.gradle: applyNativeModulesSettingsGradle called - skipping autolink')
+}
+
+def applyNativeModulesAppBuildGradle(project) {
+    println('Placeholder native_modules.gradle: applyNativeModulesAppBuildGradle called - skipping autolink')
+}
